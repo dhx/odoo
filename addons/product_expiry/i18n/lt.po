@@ -16,7 +16,7 @@ msgstr ""
 "POT-Creation-Date: 2020-09-01 07:29+0000\n"
 "PO-Revision-Date: 2020-09-07 08:17+0000\n"
 "Last-Translator: Ramunė ViaLaurea <ramune.vialaurea@gmail.com>, 2022\n"
-"Language-Team: Lithuanian (https://www.transifex.com/odoo/teams/41243/lt/)\n"
+"Language-Team: Lithuanian (https://app.transifex.com/odoo/teams/41243/lt/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
@@ -265,6 +265,8 @@ msgid ""
 "Number of days before the Expiration Date after which the goods should be "
 "removed from the stock. It will be computed on the lot/serial number."
 msgstr ""
+"Dienų skaičius prieš galiojimo pabaigos datą, po kurios produktai turi būti "
+"pašalinami iš sandėlio. Apskaičiuojamas pagal partijos / serijos numerį."
 
 #. module: product_expiry
 #: model:ir.model.fields,help:product_expiry.field_product_product__use_time
@@ -274,6 +276,9 @@ msgid ""
 "deteriorating, without being dangerous yet. It will be computed on the "
 "lot/serial number."
 msgstr ""
+"Dienų skaičius prieš galiojimo pabaigos datą, nuo kurios produkto kokybė "
+"pradeda prastėti, bet produktas išlaiko savo specifines savybes ir yra "
+"tinkamas naudoti. Apskaičiuojamas pagal partijos / serijos numerį."
 
 #. module: product_expiry
 #: model:ir.model.fields,field_description:product_expiry.field_expiry_picking_confirmation__picking_ids
@@ -412,6 +417,8 @@ msgid ""
 "You are going to deliver some product expired lots.\n"
 "Do you confirm you want to proceed ?"
 msgstr ""
+"Jūs ketinate pristatyti kai kurias produktų partijas/serijos numerius, kurių galiojimo laikas pasibaigęs.\n"
+"Patvirtinkite, ar tikrai norite tęsti?"
 
 #. module: product_expiry
 #: code:addons/product_expiry/wizard/confirm_expiry.py:0
@@ -420,3 +427,5 @@ msgid ""
 "You are going to deliver the product %(product_name)s, %(lot_name)s which is expired.\n"
 "Do you confirm you want to proceed ?"
 msgstr ""
+"Jūs ketinate pristatyti produktą %(product_name)s, su partijas/serijos  numeriu%(lot_name)s, kurio galiojimo laikas pasibaigęs.\n"
+"Patvirtinkite, ar tikrai norite tęsti?"

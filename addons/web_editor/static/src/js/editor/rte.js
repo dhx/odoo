@@ -11,6 +11,8 @@ var summernoteCustomColors = require('web_editor.rte.summernote_custom_colors');
 
 var _t = core._t;
 
+const { browser } = owl;
+
 // Summernote Lib (neek change to make accessible: method and object)
 var dom = summernote.core.dom;
 var range = summernote.core.range;
@@ -303,6 +305,7 @@ var RTEWidget = Widget.extend({
         $('.o_not_editable').attr('contentEditable', false);
 
         var $editable = this.editable();
+        this.__$editable = $editable;
 
         // When a undo/redo is performed, the whole DOM is changed so we have
         // to prepare for it (website will restart animations for example)

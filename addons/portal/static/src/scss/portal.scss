@@ -342,6 +342,10 @@ img, .media_iframe_video, .o_image {
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
+
+            &:has(a) {
+                color: $primary;
+            }
         }
     }
 
@@ -469,6 +473,8 @@ form label {
 
     .o_portal_chatter_messages {
         margin-bottom: 15px;
+        overflow-wrap: break-word;
+        word-break: break-word;
 
         .o_portal_chatter_message {
             div.media-body > p:not(.o_portal_chatter_puslished_date):last-of-type {
@@ -478,8 +484,8 @@ form label {
 
         .o_portal_chatter_message_title {
             p {
-                font-size:85%;
-                color:$o-main-color-muted;
+                font-size: 85%;
+                color: $text-muted;
                 margin: 0px;
             }
         }
@@ -559,4 +565,3 @@ form label {
         }
     }
 }
-
